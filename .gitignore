@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Local configuration
+.env
+
+# Documents and results (folders are kept with a .gitkeep)
+input/*
+output/*
+!input/.gitkeep
+!output/.gitkeep

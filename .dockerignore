@@ -1,0 +1,10 @@
+*
+!pyproject.toml
+!uv.lock
+!convert.py
+!split_chapters.py
+!extract_audio.py
+!entrypoint.sh
+!LICENSE
+!tests
+**/__pycache__
